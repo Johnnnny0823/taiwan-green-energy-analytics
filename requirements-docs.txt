@@ -1,0 +1,3 @@
+# Optional PDF generation and release audit; not needed by the static site or statistical core.
+reportlab==4.4.9
+pypdf==6.21.4

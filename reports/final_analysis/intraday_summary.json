@@ -1,0 +1,1452 @@
+{
+  "peaks": [
+    {
+      "dataset": "winter",
+      "date": "2025-12-01",
+      "n_samples": 144,
+      "solar_peak_mw": 169.871,
+      "solar_peak_time": "11:20",
+      "first_solar_above_5pct": "07:00"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-02",
+      "n_samples": 144,
+      "solar_peak_mw": 175.416,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-03",
+      "n_samples": 144,
+      "solar_peak_mw": 138.235,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-04",
+      "n_samples": 144,
+      "solar_peak_mw": 168.918,
+      "solar_peak_time": "12:50",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-05",
+      "n_samples": 144,
+      "solar_peak_mw": 167.876,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "07:00"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-06",
+      "n_samples": 144,
+      "solar_peak_mw": 176.323,
+      "solar_peak_time": "11:20",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-07",
+      "n_samples": 144,
+      "solar_peak_mw": 158.268,
+      "solar_peak_time": "11:50",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-08",
+      "n_samples": 144,
+      "solar_peak_mw": 179.239,
+      "solar_peak_time": "11:40",
+      "first_solar_above_5pct": "06:50"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-09",
+      "n_samples": 144,
+      "solar_peak_mw": 169.216,
+      "solar_peak_time": "11:20",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-10",
+      "n_samples": 144,
+      "solar_peak_mw": 139.596,
+      "solar_peak_time": "11:40",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-11",
+      "n_samples": 144,
+      "solar_peak_mw": 172.3,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-12",
+      "n_samples": 144,
+      "solar_peak_mw": 172.409,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-13",
+      "n_samples": 144,
+      "solar_peak_mw": 144.975,
+      "solar_peak_time": "10:40",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-14",
+      "n_samples": 144,
+      "solar_peak_mw": 177.621,
+      "solar_peak_time": "12:20",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-15",
+      "n_samples": 144,
+      "solar_peak_mw": 145.957,
+      "solar_peak_time": "11:50",
+      "first_solar_above_5pct": "07:00"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-16",
+      "n_samples": 144,
+      "solar_peak_mw": 156.111,
+      "solar_peak_time": "11:40",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-17",
+      "n_samples": 144,
+      "solar_peak_mw": 168.512,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-18",
+      "n_samples": 144,
+      "solar_peak_mw": 161.216,
+      "solar_peak_time": "12:30",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-19",
+      "n_samples": 144,
+      "solar_peak_mw": 91.793,
+      "solar_peak_time": "10:40",
+      "first_solar_above_5pct": "07:20"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-20",
+      "n_samples": 144,
+      "solar_peak_mw": 139.751,
+      "solar_peak_time": "13:20",
+      "first_solar_above_5pct": "07:40"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-21",
+      "n_samples": 144,
+      "solar_peak_mw": 169.51,
+      "solar_peak_time": "11:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-22",
+      "n_samples": 144,
+      "solar_peak_mw": 161.344,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-23",
+      "n_samples": 144,
+      "solar_peak_mw": 170.133,
+      "solar_peak_time": "11:10",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-24",
+      "n_samples": 144,
+      "solar_peak_mw": 178.456,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "07:20"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-25",
+      "n_samples": 144,
+      "solar_peak_mw": 179.902,
+      "solar_peak_time": "12:50",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-26",
+      "n_samples": 144,
+      "solar_peak_mw": 138.503,
+      "solar_peak_time": "11:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-27",
+      "n_samples": 144,
+      "solar_peak_mw": 130.052,
+      "solar_peak_time": "10:50",
+      "first_solar_above_5pct": "07:50"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-28",
+      "n_samples": 144,
+      "solar_peak_mw": 130.376,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "07:30"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-29",
+      "n_samples": 144,
+      "solar_peak_mw": 184.69,
+      "solar_peak_time": "12:50",
+      "first_solar_above_5pct": "07:00"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-30",
+      "n_samples": 144,
+      "solar_peak_mw": 187.003,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2025-12-31",
+      "n_samples": 144,
+      "solar_peak_mw": 175.34,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-01",
+      "n_samples": 144,
+      "solar_peak_mw": 187.429,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-02",
+      "n_samples": 144,
+      "solar_peak_mw": 186.841,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-03",
+      "n_samples": 144,
+      "solar_peak_mw": 184.062,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-04",
+      "n_samples": 144,
+      "solar_peak_mw": 166.594,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "07:20"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-05",
+      "n_samples": 144,
+      "solar_peak_mw": 169.327,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "07:20"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-06",
+      "n_samples": 144,
+      "solar_peak_mw": 153.107,
+      "solar_peak_time": "10:20",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-07",
+      "n_samples": 144,
+      "solar_peak_mw": 175.986,
+      "solar_peak_time": "11:50",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-08",
+      "n_samples": 144,
+      "solar_peak_mw": 181.016,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-09",
+      "n_samples": 144,
+      "solar_peak_mw": 146.841,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-10",
+      "n_samples": 144,
+      "solar_peak_mw": 175.066,
+      "solar_peak_time": "11:00",
+      "first_solar_above_5pct": "07:20"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-11",
+      "n_samples": 144,
+      "solar_peak_mw": 177.986,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-12",
+      "n_samples": 144,
+      "solar_peak_mw": 148.388,
+      "solar_peak_time": "13:20",
+      "first_solar_above_5pct": "07:40"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-13",
+      "n_samples": 144,
+      "solar_peak_mw": 172.552,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "07:30"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-14",
+      "n_samples": 144,
+      "solar_peak_mw": 164.855,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "07:20"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-15",
+      "n_samples": 144,
+      "solar_peak_mw": 147.506,
+      "solar_peak_time": "10:30",
+      "first_solar_above_5pct": "07:30"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-16",
+      "n_samples": 144,
+      "solar_peak_mw": 87.85,
+      "solar_peak_time": "14:20",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-17",
+      "n_samples": 144,
+      "solar_peak_mw": 126.967,
+      "solar_peak_time": "11:50",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-18",
+      "n_samples": 144,
+      "solar_peak_mw": 153.331,
+      "solar_peak_time": "11:50",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-19",
+      "n_samples": 144,
+      "solar_peak_mw": 170.995,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-20",
+      "n_samples": 144,
+      "solar_peak_mw": 175.225,
+      "solar_peak_time": "12:20",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-21",
+      "n_samples": 144,
+      "solar_peak_mw": 179.651,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-22",
+      "n_samples": 144,
+      "solar_peak_mw": 153.412,
+      "solar_peak_time": "12:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-23",
+      "n_samples": 144,
+      "solar_peak_mw": 155.815,
+      "solar_peak_time": "12:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-24",
+      "n_samples": 144,
+      "solar_peak_mw": 174.168,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "07:20"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-25",
+      "n_samples": 144,
+      "solar_peak_mw": 179.453,
+      "solar_peak_time": "12:30",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-26",
+      "n_samples": 144,
+      "solar_peak_mw": 96.58,
+      "solar_peak_time": "13:40",
+      "first_solar_above_5pct": "07:30"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-27",
+      "n_samples": 144,
+      "solar_peak_mw": 159.953,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-28",
+      "n_samples": 144,
+      "solar_peak_mw": 110.22,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-29",
+      "n_samples": 144,
+      "solar_peak_mw": 113.25,
+      "solar_peak_time": "12:30",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-30",
+      "n_samples": 144,
+      "solar_peak_mw": 113.589,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "07:50"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-01-31",
+      "n_samples": 144,
+      "solar_peak_mw": 145.478,
+      "solar_peak_time": "11:40",
+      "first_solar_above_5pct": "07:40"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-01",
+      "n_samples": 144,
+      "solar_peak_mw": 116.454,
+      "solar_peak_time": "10:30",
+      "first_solar_above_5pct": "07:30"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-02",
+      "n_samples": 144,
+      "solar_peak_mw": 134.261,
+      "solar_peak_time": "10:20",
+      "first_solar_above_5pct": "07:20"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-03",
+      "n_samples": 144,
+      "solar_peak_mw": 183.325,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-04",
+      "n_samples": 144,
+      "solar_peak_mw": 179.245,
+      "solar_peak_time": "12:20",
+      "first_solar_above_5pct": "07:40"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-05",
+      "n_samples": 144,
+      "solar_peak_mw": 182.1,
+      "solar_peak_time": "12:40",
+      "first_solar_above_5pct": "07:30"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-06",
+      "n_samples": 144,
+      "solar_peak_mw": 125.807,
+      "solar_peak_time": "11:00",
+      "first_solar_above_5pct": "07:30"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-07",
+      "n_samples": 144,
+      "solar_peak_mw": 165.152,
+      "solar_peak_time": "10:50",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-08",
+      "n_samples": 144,
+      "solar_peak_mw": 179.709,
+      "solar_peak_time": "13:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-09",
+      "n_samples": 144,
+      "solar_peak_mw": 167.153,
+      "solar_peak_time": "13:30",
+      "first_solar_above_5pct": "07:30"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-10",
+      "n_samples": 144,
+      "solar_peak_mw": 180.37,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-11",
+      "n_samples": 144,
+      "solar_peak_mw": 188.069,
+      "solar_peak_time": "12:30",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-12",
+      "n_samples": 144,
+      "solar_peak_mw": 189.777,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-13",
+      "n_samples": 144,
+      "solar_peak_mw": 179.335,
+      "solar_peak_time": "12:40",
+      "first_solar_above_5pct": "07:20"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-14",
+      "n_samples": 144,
+      "solar_peak_mw": 184.721,
+      "solar_peak_time": "12:40",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-15",
+      "n_samples": 144,
+      "solar_peak_mw": 174.775,
+      "solar_peak_time": "11:40",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-16",
+      "n_samples": 144,
+      "solar_peak_mw": 182.325,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "07:40"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-17",
+      "n_samples": 144,
+      "solar_peak_mw": 181.163,
+      "solar_peak_time": "11:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-18",
+      "n_samples": 144,
+      "solar_peak_mw": 187.312,
+      "solar_peak_time": "12:20",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-19",
+      "n_samples": 144,
+      "solar_peak_mw": 184.139,
+      "solar_peak_time": "12:30",
+      "first_solar_above_5pct": "07:20"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-20",
+      "n_samples": 144,
+      "solar_peak_mw": 172.111,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "07:40"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-21",
+      "n_samples": 144,
+      "solar_peak_mw": 176.384,
+      "solar_peak_time": "13:00",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-22",
+      "n_samples": 144,
+      "solar_peak_mw": 174.264,
+      "solar_peak_time": "12:40",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-23",
+      "n_samples": 144,
+      "solar_peak_mw": 181.691,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "07:00"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-24",
+      "n_samples": 144,
+      "solar_peak_mw": 128.181,
+      "solar_peak_time": "09:40",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-25",
+      "n_samples": 144,
+      "solar_peak_mw": 191.978,
+      "solar_peak_time": "12:30",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-26",
+      "n_samples": 144,
+      "solar_peak_mw": 91.467,
+      "solar_peak_time": "08:50",
+      "first_solar_above_5pct": "07:00"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-27",
+      "n_samples": 144,
+      "solar_peak_mw": 112.291,
+      "solar_peak_time": "09:30",
+      "first_solar_above_5pct": "06:50"
+    },
+    {
+      "dataset": "winter",
+      "date": "2026-02-28",
+      "n_samples": 144,
+      "solar_peak_mw": 116.327,
+      "solar_peak_time": "11:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-01",
+      "n_samples": 144,
+      "solar_peak_mw": 77.414,
+      "solar_peak_time": "15:30",
+      "first_solar_above_5pct": "06:50"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-02",
+      "n_samples": 144,
+      "solar_peak_mw": 178.826,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "06:30"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-03",
+      "n_samples": 144,
+      "solar_peak_mw": 171.836,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "06:50"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-04",
+      "n_samples": 144,
+      "solar_peak_mw": 73.192,
+      "solar_peak_time": "12:50",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-05",
+      "n_samples": 144,
+      "solar_peak_mw": 148.017,
+      "solar_peak_time": "13:50",
+      "first_solar_above_5pct": "06:30"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-06",
+      "n_samples": 144,
+      "solar_peak_mw": 114.701,
+      "solar_peak_time": "14:30",
+      "first_solar_above_5pct": "06:50"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-07",
+      "n_samples": 144,
+      "solar_peak_mw": 93.386,
+      "solar_peak_time": "10:30",
+      "first_solar_above_5pct": "06:40"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-08",
+      "n_samples": 144,
+      "solar_peak_mw": 124.277,
+      "solar_peak_time": "13:30",
+      "first_solar_above_5pct": "07:50"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-09",
+      "n_samples": 144,
+      "solar_peak_mw": 164.192,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "06:40"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-10",
+      "n_samples": 144,
+      "solar_peak_mw": 177.025,
+      "solar_peak_time": "12:20",
+      "first_solar_above_5pct": "06:30"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-11",
+      "n_samples": 144,
+      "solar_peak_mw": 175.515,
+      "solar_peak_time": "12:30",
+      "first_solar_above_5pct": "06:30"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-12",
+      "n_samples": 144,
+      "solar_peak_mw": 178.688,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-13",
+      "n_samples": 144,
+      "solar_peak_mw": 177.18,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-14",
+      "n_samples": 144,
+      "solar_peak_mw": 175.0,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-15",
+      "n_samples": 144,
+      "solar_peak_mw": 103.537,
+      "solar_peak_time": "12:20",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-16",
+      "n_samples": 144,
+      "solar_peak_mw": 77.91,
+      "solar_peak_time": "11:50",
+      "first_solar_above_5pct": "06:30"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-17",
+      "n_samples": 144,
+      "solar_peak_mw": 107.134,
+      "solar_peak_time": "11:20",
+      "first_solar_above_5pct": "06:30"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-18",
+      "n_samples": 144,
+      "solar_peak_mw": 155.127,
+      "solar_peak_time": "12:20",
+      "first_solar_above_5pct": "06:30"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-19",
+      "n_samples": 144,
+      "solar_peak_mw": 172.656,
+      "solar_peak_time": "12:30",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-20",
+      "n_samples": 144,
+      "solar_peak_mw": 172.993,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-21",
+      "n_samples": 144,
+      "solar_peak_mw": 164.676,
+      "solar_peak_time": "12:20",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-22",
+      "n_samples": 144,
+      "solar_peak_mw": 174.807,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-23",
+      "n_samples": 144,
+      "solar_peak_mw": 155.309,
+      "solar_peak_time": "12:40",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-24",
+      "n_samples": 144,
+      "solar_peak_mw": 74.462,
+      "solar_peak_time": "09:20",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-25",
+      "n_samples": 144,
+      "solar_peak_mw": 77.741,
+      "solar_peak_time": "14:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-26",
+      "n_samples": 144,
+      "solar_peak_mw": 190.436,
+      "solar_peak_time": "11:40",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-27",
+      "n_samples": 144,
+      "solar_peak_mw": 164.4,
+      "solar_peak_time": "13:10",
+      "first_solar_above_5pct": "06:40"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-28",
+      "n_samples": 144,
+      "solar_peak_mw": 163.302,
+      "solar_peak_time": "09:50",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-29",
+      "n_samples": 144,
+      "solar_peak_mw": 133.305,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-04-30",
+      "n_samples": 144,
+      "solar_peak_mw": 85.615,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-01",
+      "n_samples": 144,
+      "solar_peak_mw": 185.844,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-02",
+      "n_samples": 144,
+      "solar_peak_mw": 172.947,
+      "solar_peak_time": "12:20",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-03",
+      "n_samples": 144,
+      "solar_peak_mw": 179.592,
+      "solar_peak_time": "11:20",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-04",
+      "n_samples": 144,
+      "solar_peak_mw": 193.164,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-05",
+      "n_samples": 144,
+      "solar_peak_mw": 73.15,
+      "solar_peak_time": "13:30",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-06",
+      "n_samples": 144,
+      "solar_peak_mw": 182.64,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-07",
+      "n_samples": 144,
+      "solar_peak_mw": 175.245,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:40"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-08",
+      "n_samples": 144,
+      "solar_peak_mw": 182.7,
+      "solar_peak_time": "12:40",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-09",
+      "n_samples": 144,
+      "solar_peak_mw": 185.203,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-10",
+      "n_samples": 144,
+      "solar_peak_mw": 178.79,
+      "solar_peak_time": "11:20",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-11",
+      "n_samples": 144,
+      "solar_peak_mw": 175.114,
+      "solar_peak_time": "12:40",
+      "first_solar_above_5pct": "06:30"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-12",
+      "n_samples": 144,
+      "solar_peak_mw": 188.636,
+      "solar_peak_time": "13:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-13",
+      "n_samples": 144,
+      "solar_peak_mw": 161.277,
+      "solar_peak_time": "12:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-14",
+      "n_samples": 144,
+      "solar_peak_mw": 106.315,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "06:30"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-15",
+      "n_samples": 144,
+      "solar_peak_mw": 177.568,
+      "solar_peak_time": "12:20",
+      "first_solar_above_5pct": "06:30"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-16",
+      "n_samples": 144,
+      "solar_peak_mw": 175.135,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-17",
+      "n_samples": 144,
+      "solar_peak_mw": 180.048,
+      "solar_peak_time": "11:00",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-18",
+      "n_samples": 144,
+      "solar_peak_mw": 175.427,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-19",
+      "n_samples": 144,
+      "solar_peak_mw": 174.774,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-20",
+      "n_samples": 144,
+      "solar_peak_mw": 173.679,
+      "solar_peak_time": "12:20",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-21",
+      "n_samples": 144,
+      "solar_peak_mw": 148.544,
+      "solar_peak_time": "11:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-22",
+      "n_samples": 144,
+      "solar_peak_mw": 178.215,
+      "solar_peak_time": "13:30",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-23",
+      "n_samples": 144,
+      "solar_peak_mw": 175.647,
+      "solar_peak_time": "13:50",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-24",
+      "n_samples": 144,
+      "solar_peak_mw": 168.84,
+      "solar_peak_time": "10:50",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-25",
+      "n_samples": 144,
+      "solar_peak_mw": 168.724,
+      "solar_peak_time": "12:50",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-26",
+      "n_samples": 144,
+      "solar_peak_mw": 166.172,
+      "solar_peak_time": "11:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-27",
+      "n_samples": 144,
+      "solar_peak_mw": 172.856,
+      "solar_peak_time": "11:20",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-28",
+      "n_samples": 144,
+      "solar_peak_mw": 166.287,
+      "solar_peak_time": "13:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-29",
+      "n_samples": 144,
+      "solar_peak_mw": 167.514,
+      "solar_peak_time": "13:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-30",
+      "n_samples": 144,
+      "solar_peak_mw": 172.059,
+      "solar_peak_time": "13:20",
+      "first_solar_above_5pct": "06:30"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-05-31",
+      "n_samples": 144,
+      "solar_peak_mw": 179.219,
+      "solar_peak_time": "12:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-01",
+      "n_samples": 144,
+      "solar_peak_mw": 176.737,
+      "solar_peak_time": "12:20",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-02",
+      "n_samples": 144,
+      "solar_peak_mw": 172.21,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-03",
+      "n_samples": 144,
+      "solar_peak_mw": 171.262,
+      "solar_peak_time": "12:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-04",
+      "n_samples": 144,
+      "solar_peak_mw": 134.979,
+      "solar_peak_time": "09:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-05",
+      "n_samples": 144,
+      "solar_peak_mw": 161.029,
+      "solar_peak_time": "11:00",
+      "first_solar_above_5pct": "07:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-06",
+      "n_samples": 144,
+      "solar_peak_mw": 172.902,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "06:40"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-07",
+      "n_samples": 144,
+      "solar_peak_mw": 175.113,
+      "solar_peak_time": "11:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-08",
+      "n_samples": 144,
+      "solar_peak_mw": 116.539,
+      "solar_peak_time": "14:10",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-09",
+      "n_samples": 144,
+      "solar_peak_mw": 72.561,
+      "solar_peak_time": "10:50",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-10",
+      "n_samples": 144,
+      "solar_peak_mw": 123.815,
+      "solar_peak_time": "11:40",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-11",
+      "n_samples": 144,
+      "solar_peak_mw": 154.158,
+      "solar_peak_time": "10:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-12",
+      "n_samples": 144,
+      "solar_peak_mw": 115.871,
+      "solar_peak_time": "13:50",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-13",
+      "n_samples": 144,
+      "solar_peak_mw": 180.33,
+      "solar_peak_time": "12:40",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-14",
+      "n_samples": 144,
+      "solar_peak_mw": 71.791,
+      "solar_peak_time": "09:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-15",
+      "n_samples": 144,
+      "solar_peak_mw": 40.753,
+      "solar_peak_time": "13:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-16",
+      "n_samples": 144,
+      "solar_peak_mw": 119.555,
+      "solar_peak_time": "10:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-17",
+      "n_samples": 144,
+      "solar_peak_mw": 164.486,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-18",
+      "n_samples": 144,
+      "solar_peak_mw": 173.355,
+      "solar_peak_time": "11:40",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-19",
+      "n_samples": 144,
+      "solar_peak_mw": 173.833,
+      "solar_peak_time": "11:50",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-20",
+      "n_samples": 144,
+      "solar_peak_mw": 171.119,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-21",
+      "n_samples": 144,
+      "solar_peak_mw": 174.07,
+      "solar_peak_time": "12:40",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-22",
+      "n_samples": 144,
+      "solar_peak_mw": 177.702,
+      "solar_peak_time": "12:00",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-23",
+      "n_samples": 144,
+      "solar_peak_mw": 174.161,
+      "solar_peak_time": "11:40",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-24",
+      "n_samples": 144,
+      "solar_peak_mw": 169.725,
+      "solar_peak_time": "11:50",
+      "first_solar_above_5pct": "06:20"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-25",
+      "n_samples": 144,
+      "solar_peak_mw": 73.857,
+      "solar_peak_time": "09:40",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-26",
+      "n_samples": 144,
+      "solar_peak_mw": 103.381,
+      "solar_peak_time": "14:10",
+      "first_solar_above_5pct": "06:30"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-27",
+      "n_samples": 144,
+      "solar_peak_mw": 59.485,
+      "solar_peak_time": "12:50",
+      "first_solar_above_5pct": "07:30"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-28",
+      "n_samples": 144,
+      "solar_peak_mw": 140.497,
+      "solar_peak_time": "09:20",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-29",
+      "n_samples": 144,
+      "solar_peak_mw": 165.231,
+      "solar_peak_time": "13:30",
+      "first_solar_above_5pct": "06:10"
+    },
+    {
+      "dataset": "spring_q2",
+      "date": "2026-06-30",
+      "n_samples": 144,
+      "solar_peak_mw": 173.83,
+      "solar_peak_time": "11:30",
+      "first_solar_above_5pct": "06:10"
+    }
+  ]
+}

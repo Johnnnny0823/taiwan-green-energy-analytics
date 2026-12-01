@@ -1,0 +1,20 @@
+{
+  "retrieved_utc_date": "2026-11-30/2026-12-01 (session; pages read in the built-in browser)",
+  "note": "Short excerpts only, for provenance. Contact names/e-mails/phones shown on the pages are deliberately NOT copied.",
+  "sources": [
+    {"id": "L1", "url": "https://data.gov.tw/dataset/37331", "fields": {"授權方式": "政府資料開放授權條款-第1版", "更新頻率": "每1月", "提供機關": "台灣電力股份有限公司", "詮釋資料更新時間": "2026-06-16 14:45"},
+     "excerpts": ["每月月底更新三個月前資料 ... 10月底更新至4~6月、11月底更新至5~7月", "本資料集係擷取自電能管理系統(EMS)，可能會因系統維護、資料設定、傳輸等因素，而與實際數值有些許誤差",
+                  "機關回復 2026-03-16: NET_P 為瞬時淨發電量，單位為MW，... 扣除廠內用電 ... 後的實際輸出至輸電系統的電量",
+                  "機關回復 2026-11-12: 目前可下載115年4~6月份資料",
+                  "機關回復 2026-03-26/27: 已下架之資料需派專人處理並酌收作業費用"]},
+    {"id": "L2", "url": "https://data.gov.tw/dataset/19995", "fields": {"授權方式": "政府資料開放授權條款-第1版", "更新頻率": "每1月", "description": "提供上一年度及今年度至上月份為止，每日電力供需資訊"}},
+    {"id": "L3", "url": "https://data.gov.tw/dataset/8931", "fields": {"授權方式": "政府資料開放授權條款-第1版", "更新頻率": "每10分", "description": "提供台電自有及外購電力之各機組...發電量即時資訊"}},
+    {"id": "L4", "url": "https://data.gov.tw/license", "title": "政府資料開放授權條款－第1版 (中華民國104年7月27日訂定)",
+     "excerpts": ["授權使用者不限目的、時間及地域、非專屬、不可撤回、免授權金進行利用 ... 重製、散布、公開傳輸 ... 改作", "應以符合附件所示「顯名聲明」要求之方式，明確標示原資料提供機關之相關聲明", "與「創用CC授權 姓名標示 4.0 國際版本」相容"]},
+    {"id": "L5", "url": "https://www.taipower.com.tw/26275/26692/26698/normalPost", "title": "台灣電力公司網站資料開放宣告",
+     "excerpts": ["網站上刊載之所有資料與素材 ... 以無償、非專屬，得再授權之方式提供公眾使用 ... 然使用時，應註明出處", "不得惡意變更其相關資訊", "經本公司特別聲明須經同意方可使用者，不在本宣告所及範圍"]},
+    {"id": "L6", "url": "https://archive.org/about/terms", "title": "Internet Archive Terms of Use (31 Dec 2014)",
+     "excerpts": ["Access to the Archive's Collections is provided at no cost to you and is granted for scholarship and research purposes only.", "you certify that your use of any part of the Archive's Collections will be limited to noninfringing or fair use under copyright law", "if you use the Archive's Collections for any research that results in ... publication, you list the Archive as a resource in your bibliography"]},
+    {"id": "L7", "url": "https://github.com/Sea-n/taipower-data", "fields": {"license": null, "archived": true}}
+  ]
+}

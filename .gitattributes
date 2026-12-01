@@ -1,0 +1,2 @@
+# Integrity manifests cover bytes; preserve source encodings and line endings.
+* -text

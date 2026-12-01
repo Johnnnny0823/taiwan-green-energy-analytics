@@ -1,0 +1,4 @@
+threshold_pct,operator,n_days,n_valid,fraction_pct,calculated_all_days_n,calculated_all_days_fraction_pct,label
+6,<,0,663,0,0,0,研究自訂描述門檻，非官方燈號；主要分母為有效原載比率日數
+10,<,35,663,5.27903469,35,5.23168909,研究自訂描述門檻，非官方燈號；主要分母為有效原載比率日數
+15,<,154,663,23.2277526,158,23.6173393,研究自訂描述門檻，非官方燈號；主要分母為有效原載比率日數

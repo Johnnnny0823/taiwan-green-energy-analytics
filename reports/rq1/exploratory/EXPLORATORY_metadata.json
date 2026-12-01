@@ -1,0 +1,49 @@
+{
+  "label": "EXPLORATORY / SIMULATED - not part of the pre-registered RQ1 main analysis",
+  "seed": 20261201,
+  "replicates_E3_random": 200,
+  "replicates_E2_per_k": 100,
+  "observed_naive_rel_bias_same_metrics": {
+    "winter": {
+      "total": {
+        "mean": 0.010403473726042552,
+        "p99_abs_dP": 0.044882433736118645,
+        "max_abs_dP": 12.416286534887657,
+        "sd_dP": 0.5329769100725412
+      },
+      "solar": {
+        "mean": 0.013343152311274132,
+        "p99_abs_dP": 0.009240813318319238,
+        "max_abs_dP": 0.0,
+        "sd_dP": 0.014707812877988734
+      },
+      "wind": {
+        "mean": 0.019170056588699507,
+        "p99_abs_dP": 0.011904761904762784,
+        "max_abs_dP": 3.6443812233285935,
+        "sd_dP": 0.11264725706615093
+      }
+    },
+    "spring_q2": {
+      "total": {
+        "mean": 0.011330933278505593,
+        "p99_abs_dP": 0.029030012885872494,
+        "max_abs_dP": 13.058475780211685,
+        "sd_dP": 0.2464053107972975
+      },
+      "solar": {
+        "mean": 0.004848909761575638,
+        "p99_abs_dP": 0.014756199176155076,
+        "max_abs_dP": 0.0,
+        "sd_dP": 0.018769878348909492
+      },
+      "wind": {
+        "mean": 0.016907590939980406,
+        "p99_abs_dP": 0.06222222222222248,
+        "max_abs_dP": 0.2595656670113757,
+        "sd_dP": 0.06220258136696324
+      }
+    }
+  },
+  "note": "Spread across replicates describes simulation variability, NOT sampling uncertainty of RQ1."
+}

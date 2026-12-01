@@ -1,0 +1,82 @@
+{
+  "winter": {
+    "period": "winter",
+    "raw_file": "recovered/taipower_generation_10min_2025-12_2026-02.json.gz",
+    "input_metadata": {
+      "CATALOG": "UNIT_NET_P",
+      "START_DATE": "2025-12-01T00:00:00",
+      "END_DATE": "2026-02-28T23:50:00",
+      "UNIT_OF_MEASUREMENT": "MW",
+      "INTERVAL": "10MIN"
+    },
+    "raw_records": 2004912,
+    "invalid_records": 0,
+    "exact_duplicates_reconfirmed": 22032,
+    "duplicate_dates": [
+      "2026-01-01"
+    ],
+    "duplicate_records_by_date": {
+      "2026-01-01": 22032
+    },
+    "duplicate_units": 153,
+    "duplicate_timestamps": 144,
+    "max_multiplicity": 2,
+    "conflict_keys": 0,
+    "file_first_day": "2025-12-01",
+    "dup_day_is_file_first_day": false,
+    "dedup_vs_published_max_abs_diff_mw": 7.275957614183426e-12,
+    "keep_last_vs_dedup_max_abs_diff_mw": 0.0,
+    "mean_of_dups_vs_dedup_max_abs_diff_mw": 3.637978807091713e-12,
+    "nan_cells_any_treatment": 0,
+    "theta_p99_abs_dP_mw": {
+      "total": 469.6857599999995,
+      "solar": 34.083580000000005,
+      "wind": 25.19999999999999
+    },
+    "theta_hourly_p99_abs_dP_mw": {
+      "total": 1423.2446666666672,
+      "solar": 56.19807666666668,
+      "wind": 74.99866666666676
+    }
+  },
+  "spring_q2": {
+    "period": "spring_q2",
+    "raw_file": "data/external/phase2_1/raw/official37331/d006010_001_20261201.json",
+    "input_metadata": {
+      "CATALOG": "UNIT_NET_P",
+      "START_DATE": "2026-04-01T00:00:00",
+      "END_DATE": "2026-06-30T23:50:00",
+      "UNIT_OF_MEASUREMENT": "MW",
+      "INTERVAL": "10MIN"
+    },
+    "raw_records": 2026944,
+    "invalid_records": 0,
+    "exact_duplicates_reconfirmed": 22032,
+    "duplicate_dates": [
+      "2026-04-01"
+    ],
+    "duplicate_records_by_date": {
+      "2026-04-01": 22032
+    },
+    "duplicate_units": 153,
+    "duplicate_timestamps": 144,
+    "max_multiplicity": 2,
+    "conflict_keys": 0,
+    "file_first_day": "2026-04-01",
+    "dup_day_is_file_first_day": true,
+    "dedup_vs_published_max_abs_diff_mw": 7.275957614183426e-12,
+    "keep_last_vs_dedup_max_abs_diff_mw": 0.0,
+    "mean_of_dups_vs_dedup_max_abs_diff_mw": 3.637978807091713e-12,
+    "nan_cells_any_treatment": 0,
+    "theta_p99_abs_dP_mw": {
+      "total": 513.616720000003,
+      "solar": 33.19553999999996,
+      "wind": 22.50000000000003
+    },
+    "theta_hourly_p99_abs_dP_mw": {
+      "total": 1454.1504699999994,
+      "solar": 52.03390333333333,
+      "wind": 62.12766666666657
+    }
+  }
+}
