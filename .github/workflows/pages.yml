@@ -22,8 +22,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/build_site.py --out dist
-      - uses: actions/configure-pages@983d7736d9b0e703e85ab97b91d76c1210c2764c
-      - uses: actions/upload-pages-artifact@56afc609e74250e1f1b50e0e4c888236ee63b3a3
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
           path: dist
 
@@ -35,4 +35,4 @@ jobs:
     needs: build
     steps:
       - id: deployment
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6d900b0fec095369137c4
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
